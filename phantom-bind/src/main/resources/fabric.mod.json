@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "phantom_bind",
+  "version": "${version}",
+  "name": "Phantom Bind",
+  "description": "Configurable item hotkeys for Minecraft 1.21.1.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.phantombind.PhantomBindClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
